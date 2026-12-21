@@ -35,3 +35,12 @@
 ## Technical status
 
 These diagrams are authored in Mermaid for source-level editability and GitHub rendering. They should be converted into presentation-grade vector and raster plates only after the underlying model has passed legal, financial, security, and supervisory review.
+
+
+## Arabic-labelled core diagrams
+
+- [صورة النظام وحدوده](ar/01-نموذج-النظام.md)
+- [دورة إصدار UGR](ar/02-دورة-الإصدار.md)
+- [دورة استرداد UGR](ar/03-دورة-الاسترداد.md)
+- [مطابقة الاحتياطيات والالتزامات](ar/04-مطابقة-الاحتياطيات.md)
+- [تسوية التحويلات بين الحاملين](ar/05-تسوية-التحويلات.md)
