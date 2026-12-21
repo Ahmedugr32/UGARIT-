@@ -53,3 +53,8 @@ The model is intended to reduce selected sources of fragility, not to guarantee 
 - [دورة استرداد UGR](docs/diagrams/ar/03-دورة-الاسترداد.md)
 - [مطابقة الاحتياطيات](docs/diagrams/ar/04-مطابقة-الاحتياطيات.md)
 - [تحويل UGR بين الحاملين](docs/diagrams/ar/05-تسوية-التحويلات.md)
+
+
+## Final institutional document package
+
+See [Final institutional design package](docs/final-delivery.md) for the release scope, integrated document editions, and the explicit pre-launch approval gates. The diagram source atlas is [here](docs/diagrams/00-diagram-atlas.md).
