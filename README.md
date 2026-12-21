@@ -43,3 +43,13 @@ The model is intended to reduce selected sources of fragility, not to guarantee 
 - [Security threat model](docs/security/threat-model.md)
 - [Assumptions and open decisions](docs/research/assumptions-and-open-questions.md)
 - [Disclaimer](DISCLAIMER.md)
+
+
+## المخططات باللغة العربية
+
+- [الأطلس البصري الكامل](docs/diagrams/00-diagram-atlas.md)
+- [صورة النظام وحدوده](docs/diagrams/ar/01-نموذج-النظام.md)
+- [دورة إصدار UGR](docs/diagrams/ar/02-دورة-الإصدار.md)
+- [دورة استرداد UGR](docs/diagrams/ar/03-دورة-الاسترداد.md)
+- [مطابقة الاحتياطيات](docs/diagrams/ar/04-مطابقة-الاحتياطيات.md)
+- [تحويل UGR بين الحاملين](docs/diagrams/ar/05-تسوية-التحويلات.md)
