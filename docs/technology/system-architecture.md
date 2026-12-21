@@ -25,3 +25,8 @@ Bridges and external integrations create additional attack and counterparty surf
 
 ## 6. Open architecture decisions
 Public vs permissioned vs hybrid ledger; validator governance; consensus and finality; privacy model; key custody; upgrade authority; transaction reversibility; identity architecture; data retention; throughput; recovery objectives; and integration standards. These require comparative analysis before selection.
+
+
+## Operating diagrams
+
+See the [system-context diagram](../diagrams/01-system-context.md), [issuance lifecycle](../diagrams/02-issuance-lifecycle.md), [redemption lifecycle](../diagrams/03-redemption-lifecycle.md), [transfer sequence](../diagrams/04-transfer-settlement.md), and [trust-boundary model](../diagrams/10-system-state-model.md).
