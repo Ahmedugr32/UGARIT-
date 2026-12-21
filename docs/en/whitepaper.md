@@ -469,3 +469,24 @@ If holders request redemption of 2,000,000 UGR, 2,000,000 C of payable liquidity
 9. Bank for International Settlements (BIS), *Annual Economic Report 2026*, discussion of stablecoin design and the monetary and financial system. https://www.bis.org/publications/aer-2026.htm
 
 **Reference note:** These sources are regulatory and technical benchmarks. Their inclusion does not mean that any listed authority reviewed or approved UGARIT. Legal analysis must be updated after the issuer's jurisdiction is selected because laws and implementing rules change.
+
+---
+
+## 19. Reference operating diagrams
+
+The accompanying diagram atlas explains how requests, funds, liabilities, technical records, and supervisory decisions move between users, the issuer, reserve custodians, validators, independent assurance, and the competent authority. These are operating specifications, not decorative illustrations.
+
+**Diagram index:** [Complete visual atlas — 10 diagrams](../diagrams/00-diagram-atlas.md)
+
+- [System context and trust boundaries](../diagrams/01-system-context.md)
+- [Issuance lifecycle](../diagrams/02-issuance-lifecycle.md)
+- [Redemption lifecycle and failed-payment paths](../diagrams/03-redemption-lifecycle.md)
+- [Transfer and settlement sequence](../diagrams/04-transfer-settlement.md)
+- [Reserve accounting and daily reconciliation](../diagrams/05-reserve-accounting.md)
+- [Governance and separation of powers](../diagrams/06-governance-controls.md)
+- [Compliance and privacy architecture](../diagrams/07-compliance-privacy.md)
+- [Stress response and orderly wind-down](../diagrams/08-stress-recovery.md)
+- [Regulatory launch gates](../diagrams/09-regulatory-gates.md)
+- [System states and trust boundaries](../diagrams/10-system-state-model.md)
+
+The diagrams distinguish a **UGR transfer between holders**, which changes recorded ownership, from **redemption into reference currency C**, which requires a separate bank/payment-rail payout and final reconciliation. They also make explicit that minting follows receipt of eligible cleared funds and that issuance, custody, validation, and assurance are separate responsibilities.
